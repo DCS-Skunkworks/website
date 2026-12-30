@@ -12,3 +12,23 @@ function closeMenu() {
 
 menuButton.addEventListener("click", toggleMenu);
 menu.addEventListener("click", closeMenu);
+
+const copyButtons = document.querySelectorAll(".copy-button");
+let copiedTimeout;
+
+function setCopied(button, isCopied) {
+  button.classList.toggle("copied", isCopied);
+  button.querySelector("span").textContent = isCopied ? "Copied" : "Copy";
+}
+
+async function copyCode(event) {
+  const button = event.currentTarget;
+  const code = button.closest(".code-block").querySelector("pre");
+
+  await navigator.clipboard.writeText(code.textContent);
+  setCopied(button, true);
+  clearTimeout(copiedTimeout);
+  copiedTimeout = setTimeout(() => setCopied(button, false), 2000);
+}
+
+copyButtons.forEach((button) => button.addEventListener("click", copyCode));
