@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Privacy - DCS-BIOS</title>
+    <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+    <link rel="icon" href="/images/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/css/tokens.css">
+    <link rel="stylesheet" href="/css/main.css">
+    <script src="/js/main.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <nav class="site-nav container" aria-label="Main">
+        <a class="site-name" href="/">
+          <img src="/images/logo.svg" alt="">
+          DCS-BIOS
+        </a>
+        <button class="menu-button button button-secondary icon-button" type="button" title="Menu" aria-label="Menu" aria-expanded="false" aria-controls="menu">
+          <svg class="icon icon-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg>
+          <svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+        <ul class="menu" id="menu">
+          <li><a href="/#features">Features</a></li>
+          <li><a href="/#installation">Installation</a></li>
+          <li><a href="/#faq">FAQ</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="container">
+      <article class="section text-page">
+        <h1>Privacy</h1>
+        <p class="lead">This website has no analytics. The Argus app does have some basic telemetry that you can turn off.</p>
+
+        <h2>Website</h2>
+        <p>We use Cloudflare to host and distribute this website.</p>
+        <p>To do this, Cloudflare processes technical data such as your IP address. See the <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare privacy policy</a>.</p>
+
+        <h2>Code and releases</h2>
+        <p>We use GitHub to host our code and releases.</p>
+        <p>When you visit GitHub or download a release, GitHub also processes technical data such as your IP address. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>.</p>
+
+        <h2>Argus telemetry</h2>
+        <p>Telemetry in argus is only there to help us catch bugs as soon as possible and get an idea of the number of users and what DCS-BIOS modules they use so that we can prioritize supporting them.</p>
+        <p>Telemetry is your choice, Argus asks you during setup, and sends nothing before you choose or if you decline.</p>
+        <p>The Argus app logs some telemetry on PostHog EU:</p>
+        <ul>
+          <li>Errors and warnings</li>
+          <li>Version of the app and of DCS-BIOS</li>
+          <li>DCS-BIOS modules used</li>
+        </ul>
+        <p>We use this data to fix errors and to decide which modules and versions to support. We remove any personal information from error reports and do not log IP adresses.</p>
+
+        <h2>Your Telemetry ID</h2>
+        <p>This data is only related to a Telemetry ID, a random value generated on install. You can regenerate your Telemetry ID or disable telemetry in the settings of the app.</p>
+
+        <h2>Your rights</h2>
+        <p>You can ask us for a copy of the data related to your Telemetry ID, or ask us to delete it. Include your Telemetry ID so we can find the data.</p>
+        <p>You can also file a complaint with your local data protection authority.</p>
+
+        <h2>Contact</h2>
+        <p>Contact us at captain@dcsbios.com.</p>
+        <p>Last updated on 30 December 2026.</p>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-columns container">
+        <section class="footer-about">
+          <h2>About DCS-BIOS</h2>
+          <p>DCS-BIOS is a community project run by volunteers with a shared passion for flight simulators and pit building.</p>
+        </section>
+        <section>
+          <h2>Legal</h2>
+          <ul>
+            <li><a href="https://github.com/DCS-Skunkworks/dcs-bios/blob/main/LICENSE">License</a></li>
+            <li><a href="/privacy">Privacy</a></li>
+          </ul>
+        </section>
+        <section>
+          <h2>Related tools</h2>
+          <ul>
+            <li><a href="https://github.com/DCS-Skunkworks/bort">Bort</a></li>
+            <li><a href="https://github.com/DCS-Skunkworks/dcs-bios-arduino-library">Arduino Library</a></li>
+          </ul>
+        </section>
+        <section>
+          <h2>Help</h2>
+          <ul>
+            <li><a href="https://github.com/DCS-Skunkworks/dcs-bios/issues/new/choose">Bug Report</a></li>
+            <li><a href="https://github.com/DCS-Skunkworks/dcs-bios/discussions">GitHub Discussions</a></li>
+            <li><a href="https://discord.gg/5svGwKX">Discord</a></li>
+          </ul>
+        </section>
+      </div>
+    </footer>
+  </body>
+</html>
