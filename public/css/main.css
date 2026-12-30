@@ -251,7 +251,6 @@ button {
     height: 40px;
     padding: 4px;
     border-radius: var(--radius-small);
-    background: var(--color-logo-backing);
   }
 }
 
