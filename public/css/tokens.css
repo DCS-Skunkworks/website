@@ -1,0 +1,62 @@
+:root {
+  color-scheme: light dark;
+
+  --color-bg-page: light-dark(#f6f5f0, #121411);
+  --color-bg-sidebar: light-dark(#fbfaf7, #171a16);
+  --color-bg-surface: light-dark(#ffffff, #1e221d);
+  --color-bg-sunken: light-dark(#f6f5f0, #0e100d);
+  --color-bg-selected: light-dark(#e6eddf, #1f2e1a);
+
+  --color-text-primary: light-dark(#161a14, #edeee8);
+  --color-text-body: light-dark(#4a5046, #c3c7bc);
+  --color-text-muted: light-dark(#5a6056, #a2a79c);
+  --color-text-on-action: #ffffff;
+  --color-text-link: light-dark(#1f5a14, #8fd67a);
+
+  --color-border-subtle: light-dark(#e6e4dc, #2e332c);
+  --color-border-default: light-dark(#cfcdc3, #363c34);
+  --color-border-control: light-dark(#8b8f86, #6b7166);
+
+  --color-action-primary: light-dark(#1f5a14, #2f7a21);
+  --color-action-primary-hover: #2a6b1d;
+  --color-action-primary-pressed: light-dark(#174510, #1f5a14);
+  --color-action-primary-edge: #123a0c;
+  --color-action-secondary: light-dark(#ffffff, #2e332c);
+  --color-action-secondary-hover: light-dark(#f6f5f0, #363c34);
+  --color-action-secondary-pressed: light-dark(#e6eddf, #1f2e1a);
+  --color-action-secondary-edge: light-dark(#d6d3c8, #050605);
+
+  --color-card-edge: light-dark(#e2dfd5, #0e100d);
+  --color-focus-ring: light-dark(#1f5a14, #8fd67a);
+  --color-logo-backing: #f6f5f0;
+
+  --radius-small: 6px;
+  --radius-control: 8px;
+  --radius-card: 12px;
+
+  --font-sans: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", "Cascadia Mono", Consolas, monospace;
+
+  --typography-h1: 600 3.75rem / 3.875rem var(--font-sans);
+  --typography-h2: 600 2.25rem / 2.625rem var(--font-sans);
+  --typography-subsection-title: 600 1.5rem / 2rem var(--font-sans);
+  --typography-h3: 600 1.25rem / 1.75rem var(--font-sans);
+  --typography-lead: 400 1.125rem / 1.75rem var(--font-sans);
+  --typography-text: 400 1rem / 1.5rem var(--font-sans);
+  --typography-text-app: 400 0.875rem / 1.25rem var(--font-sans);
+  --typography-label: 600 0.875rem / 1.25rem var(--font-sans);
+  --typography-label-large: 600 1rem / 1.5rem var(--font-sans);
+  --typography-code: 400 0.875rem / 1.25rem var(--font-mono);
+  --typography-overline: 500 0.75rem / 1rem var(--font-mono);
+
+  --page-gutter: 56px;
+}
+
+@media (width < 768px) {
+  :root {
+    --typography-h1: 600 2.25rem / 2.5rem var(--font-sans);
+    --typography-h2: 600 1.875rem / 2.25rem var(--font-sans);
+
+    --page-gutter: 20px;
+  }
+}
