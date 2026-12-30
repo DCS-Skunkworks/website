@@ -12,9 +12,54 @@
   </head>
   <body>
     <header>
-		<h1>DCS-BIOS</h1>
+      <nav class="site-nav container" aria-label="Main">
+        <a class="site-name" href="/">
+          <img src="/images/logo.svg" alt="">
+          DCS-BIOS
+        </a>
+        <button class="menu-button button button-secondary icon-button" type="button" title="Menu" aria-label="Menu" aria-expanded="false" aria-controls="menu">
+          <svg class="icon icon-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg>
+          <svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+        <ul class="menu" id="menu">
+          <li><a href="/#features">Features</a></li>
+          <li><a href="/#installation">Installation</a></li>
+          <li><a href="/#faq">FAQ</a></li>
+        </ul>
+      </nav>
     </header>
 
     <main></main>
+
+    <footer class="site-footer">
+      <div class="footer-columns container">
+        <section class="footer-about">
+          <h2>About DCS-BIOS</h2>
+          <p>DCS-BIOS is a community project run by volunteers with a shared passion for flight simulators and pit building.</p>
+        </section>
+        <section>
+          <h2>Legal</h2>
+          <ul>
+            <li><a href="https://github.com/DCS-Skunkworks/dcs-bios/blob/main/LICENSE">License</a></li>
+            <li><a href="/privacy">Privacy</a></li>
+          </ul>
+        </section>
+        <section>
+          <h2>Related tools</h2>
+          <ul>
+            <li><a href="https://github.com/DCS-Skunkworks/bort">Bort</a></li>
+            <li><a href="https://github.com/DCS-Skunkworks/dcs-bios-arduino-library">Arduino Library</a></li>
+          </ul>
+        </section>
+        <section>
+          <h2>Help</h2>
+          <ul>
+            <li><a href="https://github.com/DCS-Skunkworks/dcs-bios/issues/new/choose">Bug Report</a></li>
+            <li><a href="https://github.com/DCS-Skunkworks/dcs-bios/discussions">GitHub Discussions</a></li>
+            <li><a href="https://discord.gg/5svGwKX">Discord</a></li>
+          </ul>
+        </section>
+      </div>
+    </footer>
   </body>
 </html>
