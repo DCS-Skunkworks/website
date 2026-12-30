@@ -29,6 +29,7 @@
   --color-card-edge: light-dark(#e2dfd5, #0e100d);
   --color-focus-ring: light-dark(#1f5a14, #8fd67a);
   --color-logo-backing: #f6f5f0;
+  --color-logo-tile: #1e221d;
 
   --radius-small: 6px;
   --radius-control: 8px;
@@ -41,6 +42,7 @@
   --typography-h2: 600 2.25rem / 2.625rem var(--font-sans);
   --typography-subsection-title: 600 1.5rem / 2rem var(--font-sans);
   --typography-h3: 600 1.25rem / 1.75rem var(--font-sans);
+  --typography-faq-question: 600 1.125rem / 1.625rem var(--font-sans);
   --typography-lead: 400 1.125rem / 1.75rem var(--font-sans);
   --typography-text: 400 1rem / 1.5rem var(--font-sans);
   --typography-text-app: 400 0.875rem / 1.25rem var(--font-sans);
